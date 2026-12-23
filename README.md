@@ -11,6 +11,10 @@ St. Nikolai Velimirovich's *Prologue from Ochrid*, translated into English direc
 
 Suggested attribution: *"The Prologue from Ochrid, translated by Marcian Sakarya, Ochrid (https://ochrid.com), CC BY-SA 4.0."*
 
+## Why only the Prologue
+
+The Prologue is published here as open data for anyone building apps. Every other translation on ochrid.com is also CC BY-SA 4.0 and free to share; read them on the site.
+
 ## Dates
 
 Files are keyed by the **Julian (Old Calendar)** date, as in the original book. `date_gregorian` gives the corresponding civil date for 1900–2099 (+13 days) in a **common year**.
