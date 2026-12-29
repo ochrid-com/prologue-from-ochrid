@@ -54,4 +54,4 @@ git clone https://github.com/ochrid-com/prologue-from-ochrid.git
 
 Corrections land continuously. Run `git pull` from time to time to stay current. To be notified of changes, including days moving from `translated` to `verified`, subscribe to the commit feed in any RSS reader: https://github.com/ochrid-com/prologue-from-ochrid/commits/main.atom
 
-Generated 2026-12-28.
+Generated 2026-12-29.
