@@ -1,6 +1,6 @@
 # The Prologue from Ochrid — English
 
-St. Nikolai Velimirovich's *Prologue from Ochrid*, translated into English directly from the original Serbian by [Ochrid](https://ochrid.com). © Marcian Sakarya. 366 days.
+St. Nikolai Velimirovich's *Prologue from Ochrid*, translated into English directly from the original Serbian by [OCHRID](https://ochrid.com). © Marcian Sakarya. 366 days.
 
 ## License
 
@@ -9,7 +9,7 @@ St. Nikolai Velimirovich's *Prologue from Ochrid*, translated into English direc
 - keep the credit line below, with a link to https://ochrid.com, and
 - release adapted versions of the text under the same license.
 
-Suggested attribution: *"The Prologue from Ochrid, © Marcian Sakarya, Ochrid (ochrid.com), CC BY-SA 4.0"*
+Suggested attribution: *"The Prologue from Ochrid, © Marcian Sakarya, OCHRID (ochrid.com), CC BY-SA 4.0"*
 
 ## Why only the Prologue
 
