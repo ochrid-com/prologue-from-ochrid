@@ -9,7 +9,7 @@ St. Nikolai Velimirovich's *Prologue from Ochrid*, translated into English direc
 - credit **Marcian Sakarya** and **ochrid.com** with a link to https://ochrid.com, and
 - release adapted versions of the text under the same license.
 
-Suggested attribution: *"The Prologue from Ochrid, translated by Marcian Sakarya, Ochrid (https://ochrid.com), CC BY-SA 4.0."*
+Suggested attribution: *"The Prologue from Ochrid, © Marcian Sakarya, Ochrid (ochrid.com), CC BY-SA 4.0"*
 
 ## Why only the Prologue
 
@@ -54,4 +54,4 @@ git clone https://github.com/ochrid-com/prologue-from-ochrid.git
 
 Corrections land continuously. Run `git pull` from time to time to stay current. To be notified of changes, including days moving from `translated` to `verified`, subscribe to the commit feed in any RSS reader: https://github.com/ochrid-com/prologue-from-ochrid/commits/main.atom
 
-Generated 2026-12-30.
+Generated 2026-12-31.
